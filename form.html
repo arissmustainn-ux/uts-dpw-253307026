@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isi Formulir — PPDB Sekolah Global Nusantara</title>
+  <link rel="stylesheet" href="asset/css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-badge">Tahun Ajaran 2026 / 2027</div>
+    <h1>Penerimaan Peserta Didik Baru</h1>
+    <p class="subtitle">Sekolah Global Nusantara &mdash; Portal Pendaftaran Resmi</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="alur.html">Alur Pendaftaran</a>
+    <a href="form.html">Isi Formulir</a>
+  </nav>
+
+  <main>
+
+    <div class="card">
+      <div class="section-label">Formulir Pendaftaran</div>
+      <h2 class="section-title">Formulir Biodata Calon Siswa</h2>
+      <div class="divider"></div>
+      <p class="section-desc">
+        Mohon isi data berikut dengan benar sesuai dokumen asli.
+        Pastikan NIK yang dimasukkan terdiri dari tepat <strong>16 digit angka</strong>.
+      </p>
+
+      <form id="formPendaftaran" onsubmit="return false;">
+
+        <div class="form-group">
+          <label class="form-label" for="nama">
+            Nama Lengkap Sesuai Ijazah/Akta
+            <span class="form-hint">— wajib diisi</span>
+          </label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Cth: Budi Santoso"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="nik">
+            Nomor Induk Kependudukan (NIK)
+            <span class="form-hint">— 16 digit</span>
+          </label>
+          <input
+            type="number"
+            id="nik"
+            name="nik"
+            placeholder="16 Digit NIK"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="jalur">
+            Jalur Pendaftaran
+            <span class="form-hint">— pilih salah satu</span>
+          </label>
+          <select id="jalur" name="jalur">
+            <option value="">— Pilih Jalur —</option>
+            <option value="zonasi">Zonasi</option>
+            <option value="prestasi">Prestasi</option>
+            <option value="afirmasi">Afirmasi</option>
+            <option value="mutasi">Perpindahan Tugas Orang Tua</option>
+          </select>
+        </div>
+
+        <button
+          type="button"
+          class="btn-submit"
+          onclick="handleFormSubmit()"
+        >
+          Kirim Pendaftaran
+        </button>
+
+      </form>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 <span>Sekolah Global Nusantara</span>. Terakreditasi A.
+  </footer>
+
+  <div id="toast"></div>
+  <script src="asset/javascript/script.js"></script>
+</body>
+</html>
